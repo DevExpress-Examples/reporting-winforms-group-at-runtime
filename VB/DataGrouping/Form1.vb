@@ -19,7 +19,7 @@ Namespace DataGrouping
             ' Create a report.
             Dim report As XtraReport = New XtraReport()
             ' Create a data source with the required connection parameters.  
-            Dim connectionParameters As Access97ConnectionParameters = New Access97ConnectionParameters("../../nwind.mdb", "", "")
+            Dim connectionParameters As SQLiteConnectionParameters = New SQLiteConnectionParameters("Data\nwind.db", "")
             Dim ds As SqlDataSource = New SqlDataSource(connectionParameters)
             Dim query As CustomSqlQuery = New CustomSqlQuery()
             query.Name = "customQuery"

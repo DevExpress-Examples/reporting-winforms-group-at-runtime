@@ -17,8 +17,8 @@ namespace DataGrouping {
             XtraReport report = new XtraReport();
 
             // Create a data source with the required connection parameters.  
-            Access97ConnectionParameters connectionParameters =
-                new Access97ConnectionParameters("../../nwind.mdb", "", "");
+            SQLiteConnectionParameters connectionParameters =
+                new SQLiteConnectionParameters(@"Data\nwind.db", "");
             SqlDataSource ds = new SqlDataSource(connectionParameters);   
             CustomSqlQuery query = new CustomSqlQuery();
             query.Name = "customQuery";
