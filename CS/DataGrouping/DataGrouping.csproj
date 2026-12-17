@@ -167,8 +167,8 @@
     </BootstrapperPackage>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="System.Data.SQLite.Core">
-      <Version>1.0.119</Version>
+    <PackageReference Include="Microsoft.Data.Sqlite">
+      <Version>10.0.16</Version>
     </PackageReference>
   </ItemGroup>
   <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
